@@ -64,4 +64,36 @@
 * As a logged in user, I want to be able to delete my drinks by clicking a Delete button from order summary page.
   * When I'm on the order summary page:
     * I can click "Delete" to permanently delete a drink I have created.
-      
+   
+## Reviews and ratings
+
+### Create a review
+
+* As a logged in user, I want to be able to leave a review on the drink I have ordered and rate on the drink as well.
+  * When I am on the single drink page:
+    * I can click leave a review button to create a review. 
+
+### Viewing a review
+
+* As a logged in _or_ logged out user, I want to be able to view a review and rating on the drink.
+  * When I am on the single drink page:
+    * I can view its reviews at the bottom.
+  * When I am on the all drinks page:
+    * I can view the rating on each drink if there is a review or New if there is no reviews for the drink yet.
+
+### Update a review
+
+* As a logged in user, I want to be able to edit review and rating on the drink.
+  * When I am on the single drink page:
+    * I can click edit review button to edit a review. 
+
+### Delete a review
+
+* As a logged in user, I want to be able to delete my review on the drink .
+  * When I am on the single drink page:
+    * I can click delete my review button to permanently remove my review. 
+
+
+ 
+
+
