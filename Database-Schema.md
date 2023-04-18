@@ -41,6 +41,23 @@
 `DELETE /api/orders/:id`
   * Delete an order
 
+## Drinks
+
+`GET /api/drinks/`
+  * Return the information for all drinks
+
+`GET /api/drinks/:id`
+  * Return the information for one drink
+
+`POST /api/drinks`
+  * Creates a new drink
+
+`PUT /api/drinks/:id`
+  * Edit a drink
+
+`DELETE /api/drink/:id`
+  * Delete a drink
+
 ## Reviews
 
 `GET /api/reviews/`
