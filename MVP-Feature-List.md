@@ -11,7 +11,7 @@ Coffeebucks, an online coffee ordering app, is a website for users to order thei
 * Logged in users can submit orders of drinks that they would like to get. 
 * Logged in users can customize however they like for their drinks.
 * All users can view all of the drinks that are available to order and other users' reviews.
-## 4. Comments and ratings
+## 4. Reviews and ratings
 * Logged in users can post reviews and rate on drinks.
 * Logged in users can edit and delete their own reviews.
 * All users can view the reviews and rating on a drink.
