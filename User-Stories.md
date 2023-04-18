@@ -64,6 +64,32 @@
 * As a logged in user, I want to be able to delete my drinks by clicking a Delete button from order summary page.
   * When I'm on the order summary page:
     * I can click "Delete" to permanently delete a drink I have created.
+
+## Cart
+
+### Create cart
+
+* As a logged in user, I want to be add drink to my cart.
+  * When I am on the single drink page:
+    * I can click add a drink to add drink to my cart. 
+
+### Viewing cart
+
+* As a logged in user, I want to be able to view my cart.
+  * When I am on the cart page:
+    * I can view all the drinks and prices.
+
+### Update cart
+
+* As a logged in user, I want to be able to edit my cart.
+  * When I am on the cart page:
+    * I can click edit button to change drink quantity. 
+
+### Delete cart
+
+* As a logged in user, I want to be able to delete my cart .
+  * When I am on the cart page:
+    * I can click delete my cart to permanently remove my cart. 
    
 ## Reviews and ratings
 
