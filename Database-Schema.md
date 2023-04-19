@@ -1,4 +1,4 @@
-> Database Schema and Backend Routes![DB_diagram](https://raw.githubusercontent.com/daniellelei/CapstoneProject/main/assets/DB_diagram.png)
+> Database Schema and Backend Routes![DB_diagram](https://github.com/daniellelei/CapstoneProject/blob/main/assets/DB_diagram.png)
 
 # Backend Routes
 
