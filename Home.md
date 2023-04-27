@@ -8,8 +8,9 @@ Welcome to the CapstoneProject wiki!
 
 # [User Stories](https://github.com/daniellelei/CapstoneProject/wiki/User-Stories)
   1. Users
-  2. Drink Orders
-  3. Reviews and ratings
+  2. Drink Customizations
+  3. Posts
+  4. Reviews and ratings
 
 # [Database Schema and Backend Routes](https://github.com/daniellelei/CapstoneProject/wiki/Database-Schema)
   1. DB diagram
