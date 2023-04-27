@@ -38,40 +38,43 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## Drink Orders
+## Drink Customizations
 
-### Create Orders
-* As a logged in user, I want to be able to submit new order.
+### Create Customization
+* As a logged in user, I want to be able to submit new customization.
   * When I'm on the product page:
-    * I can customize and add my drink to my order.
-      * So that I can see it in my order list and submit order from there. 
+    * I can customize or add my drink without being customized to my cart.
+      * So that I can see it in my cart and submit it from there. 
 
-### Viewing Orders
+### Viewing Customization
 
-* As a logged in user, I want to be able to view a history of my 10 recent drink orders.
-  * When I'm on the order-history page:
-    * I can view the ten most recently drink orders.
+* As a logged in user, I want to be able to view my customizations.
+  * When I'm on My-Favorites page:
+    * I can view all of my customizations.
       
-### Updating Orders
+### Updating Customization
 
-* As a logged in user, I want to be able to edit my drink by clicking My Current Order button.
-  * When I'm on the order summary page:
+* As a logged in user, I want to be able to edit my customization by clicking edit button.
+  * When I'm on My-Favorites page or single customization page:
     * I can click "Edit" to make permanent changes to drink I have created.
-      * So that I can fix any errors I make in my drinks.
+      * So that I can fix any errors I make in my customization.
 
-### Deleting Orders
+### Deleting Customization
 
-* As a logged in user, I want to be able to delete my drinks by clicking a Delete button from order summary page.
-  * When I'm on the order summary page:
-    * I can click "Delete" to permanently delete a drink I have created.
+* As a logged in user, I want to be able to delete my customization by clicking a Delete button from My-Favorite page and single customization page.
+  * When I'm My-Favorite page:
+    * I can click "Delete" to permanently delete a customization I have created.
 
 ## Cart
 
 ### Create cart
 
 * As a logged in user, I want to be add drink to my cart.
-  * When I am on the single drink page:
+  * When I am on the all drinks page and single drink page:
     * I can click add a drink to add drink to my cart. 
+  * When I am on My-Favorite page and single customization page:
+    * I can click add to cart to add customized drink to my cart as well.
+
 
 ### Viewing cart
 
@@ -83,14 +86,42 @@
 
 * As a logged in user, I want to be able to edit my cart.
   * When I am on the cart page:
-    * I can click edit button to change drink quantity. 
+    * I can click delete button to remove a drink from my cart. 
 
 ### Delete cart
 
 * As a logged in user, I want to be able to delete my cart .
   * When I am on the cart page:
-    * I can click delete my cart to permanently remove my cart. 
-   
+    * I can click checkout to place an order (remove cart). 
+
+## Posts
+
+### Create a post
+
+* As a logged in user, I want to be able to create a post on Feed page.
+  * When I am on the Feed page:
+    * I can click the plus button to create a post and also share my customization. 
+
+### Viewing a post
+
+* As a logged in _or_ logged out user, I want to be able to view a post.
+  * When I am on Feed page:
+    * I can view all the posts.
+  * When I am on the single post page:
+    * I can view the post details.
+
+### Update a post
+
+* As a logged in user, I want to be able to edit post.
+  * When I am on the single post page of mine:
+    * I can click edit button to edit a post. 
+
+### Delete a post
+
+* As a logged in user, I want to be able to delete my post .
+  * When I am on the single drink page:
+    * I can click delete my review to permanently remove my post. 
+ 
 ## Reviews and ratings
 
 ### Create a review
