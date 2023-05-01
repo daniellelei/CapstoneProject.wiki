@@ -24,21 +24,21 @@
 `DELETE /api/auth`
   * Logs our a user
 
-## Orders
+## Customizations
 
-`GET /api/orders/`
+`GET /api/customizations/`
   * Return the information for all orders
 
-`GET /api/orders/:id`
+`GET /api/customizations/:id`
   * Return the information for one order
 
-`POST /api/orders`
+`POST /api/customizations`
   * Creates a new order
 
-`PUT /api/orders/:id`
+`PUT /api/customizations/:id`
   * Edit an order
 
-`DELETE /api/orders/:id`
+`DELETE /api/customizations/:id`
   * Delete an order
 
 ## Drinks
